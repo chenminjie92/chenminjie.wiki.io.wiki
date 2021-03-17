@@ -1,1 +1,4 @@
-Welcome to the chenminjie.wiki.io wiki!
+# 学习笔记
+## iOS
+* 组件化
+ * 名次解释
