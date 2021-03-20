@@ -14,3 +14,5 @@
 ## 4. 执行podinstall  
    cd ~/xxxx/xxxx // (iOS项目路径)  
    pod install  
+## 5. 禁用bitcode，设置环境变量  
+   找到你的target，Build Settings->Build Options->Enable Bitcode设置为NO，另外在Preprocessor Macros添加FLUTTER_BUILD_MODE=Debug和FLUTTER_BUILD_MODE=Release，如果还有其他环境需要根据情况选择Debug或Release。
